@@ -1,0 +1,4 @@
+flask
+flask-cors
+# (선택) 의미 임베딩 1차 채점 — 메모리 많이 씀. 무료 호스팅에선 빼는 걸 권장(lexical + Gemini로 충분).
+# sentence-transformers

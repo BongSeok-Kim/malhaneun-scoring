@@ -1,0 +1,3344 @@
+{
+  "meta": {
+    "sodanwon_id": "I-1-01",
+    "sodanwon_title": "제곱근의 뜻과 성질",
+    "book": "숨마쿰라우데 중학수학 개념기본서 3-상",
+    "total_questions": 54,
+    "schema_version": "pilot-1.0",
+    "field_desc": {
+      "objective_id/objective": "학습목적(파생 축)",
+      "source": "book_QA(책 중요QA)/book_example(예제)/AI_generated(AI 확장)",
+      "question_type": "개념설명/개념비교/계산/참거짓판별/오류찾기/조건추론/실생활응용/서술형설명/함정",
+      "difficulty": "하/중/상",
+      "required_keywords": "모범답안에 반드시 포함돼야 하는 핵심 키워드(채점 피처)",
+      "common_mistakes": "자주 하는 실수(XAI 리포트/오류 피처)"
+    },
+    "rubric_mode": "offline"
+  },
+  "concepts": {
+    "sodanwon_id": "I-1-01",
+    "sodanwon_title": "제곱근의 뜻과 성질",
+    "summary": [
+      "제곱근의 뜻: 어떤 수 x를 제곱하여 a(a≥0)가 될 때, 즉 x²=a일 때 x를 a의 제곱근이라 한다.",
+      "제곱근의 개수: 양수는 2개(절댓값이 같은 양수·음수), 0은 1개(0), 음수는 없다.",
+      "제곱근의 표현: 양의 제곱근 √a, 음의 제곱근 -√a, 둘을 함께 ±√a. √를 근호라 하고 √a를 '제곱근 a' 또는 '루트 a'라 읽는다. (근호 안 a는 0 또는 양수)",
+      "제곱근의 성질(a>0): (√a)²=a, (-√a)²=a, √(a²)=a, √((-a)²)=a.",
+      "√(a²)=|a|: a≥0이면 a, a<0이면 -a.",
+      "제곱수의 제곱근은 근호 없이 나타낼 수 있다. √((자연수)²)=(자연수).",
+      "√(자연수)가 자연수가 되려면 근호 안이 제곱수여야 한다(소인수의 지수가 모두 짝수).",
+      "제곱근의 대소(a>0,b>0): a<b이면 √a<√b, 역도 성립. 음수는 -√a꼴로 부호가 반대가 됨에 주의."
+    ]
+  },
+  "qa": [
+    {
+      "id": "I-1-01-001",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q001",
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "제곱근이란 무엇인지 말로 설명해 보세요.",
+      "model_answer": "어떤 수 x를 제곱하여 a(a≥0)가 될 때, 즉 x²=a일 때 x를 a의 제곱근이라고 합니다.",
+      "required_keywords": [
+        "제곱",
+        "x²=a",
+        "a의 제곱근"
+      ],
+      "common_mistakes": [
+        "'제곱'과 '제곱근'을 혼동",
+        "a≥0 조건 누락"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "제곱",
+            "keywords": [
+              "제곱"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "x²=a",
+            "keywords": [
+              "x²=a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "a의 제곱근",
+            "keywords": [
+              "a의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "'제곱'과 '제곱근'을 혼동",
+          "a≥0 조건 누락"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-002",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제1",
+      "question_type": "계산",
+      "difficulty": "하",
+      "question": "9의 제곱근을 모두 구하고 왜 그런지 설명해 보세요.",
+      "model_answer": "3과 -3입니다. 3²=9, (-3)²=9로 제곱하면 9가 되기 때문입니다.",
+      "required_keywords": [
+        "3",
+        "-3",
+        "제곱하면 9"
+      ],
+      "common_mistakes": [
+        "-3을 빠뜨리고 3만 답함"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "3",
+            "keywords": [
+              "3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-3",
+            "keywords": [
+              "-3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "제곱하면 9",
+            "keywords": [
+              "제곱하면 9"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-3을 빠뜨리고 3만 답함"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-003",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념비교",
+      "difficulty": "중",
+      "question": "'제곱'과 '제곱근'은 어떤 관계인지 설명해 보세요.",
+      "model_answer": "제곱근은 제곱의 반대(역) 과정입니다. 어떤 수를 제곱하면 그 결과가 나오고, 거꾸로 제곱하여 그 수가 되게 하는 근원이 제곱근입니다.",
+      "required_keywords": [
+        "반대",
+        "역",
+        "제곱",
+        "근원"
+      ],
+      "common_mistakes": [
+        "제곱과 제곱근을 같은 것으로 설명"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "반대",
+            "keywords": [
+              "반대"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "역",
+            "keywords": [
+              "역"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱",
+            "keywords": [
+              "제곱"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "근원",
+            "keywords": [
+              "근원"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "제곱과 제곱근을 같은 것으로 설명"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-004",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "조건추론",
+      "difficulty": "중",
+      "question": "어떤 수 a의 제곱근이 ±7이라면 a의 값은 얼마인지 설명해 보세요.",
+      "model_answer": "a=49입니다. 제곱근이 ±7이라는 것은 7²=49, (-7)²=49이므로 제곱하여 a가 되는 수가 ±7, 즉 a=49입니다.",
+      "required_keywords": [
+        "49",
+        "7²",
+        "제곱"
+      ],
+      "common_mistakes": [
+        "a=7이라고 답",
+        "a=±7이라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "49",
+            "keywords": [
+              "49"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "7²",
+            "keywords": [
+              "7²"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "제곱",
+            "keywords": [
+              "제곱"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "a=7이라고 답",
+          "a=±7이라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-005",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "실생활응용",
+      "difficulty": "중",
+      "question": "넓이가 16인 정사각형의 한 변의 길이를 제곱근 개념으로 설명해 보세요.",
+      "model_answer": "한 변의 길이를 x라 하면 x²=16이고 길이는 양수이므로 x=4입니다. 즉 16의 양의 제곱근이 한 변의 길이입니다.",
+      "required_keywords": [
+        "x²=16",
+        "4",
+        "양수",
+        "양의 제곱근"
+      ],
+      "common_mistakes": [
+        "-4까지 답으로 씀(길이는 양수)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "x²=16",
+            "keywords": [
+              "x²=16"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "4",
+            "keywords": [
+              "4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "양수",
+            "keywords": [
+              "양수"
+            ],
+            "synonyms": [
+              "0보다 큰",
+              "양의 수",
+              "플러스 수"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "양의 제곱근",
+            "keywords": [
+              "양의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-4까지 답으로 씀(길이는 양수)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-006",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "오류찾기",
+      "difficulty": "상",
+      "question": "한 학생이 '16의 제곱근은 4다'라고 답했습니다. 무엇이 잘못됐는지 지적하고 바르게 설명해 보세요.",
+      "model_answer": "음의 제곱근 -4를 빠뜨린 것이 잘못입니다. 16의 제곱근은 제곱하여 16이 되는 수이므로 4와 -4 두 개입니다.",
+      "required_keywords": [
+        "-4",
+        "두 개",
+        "음의 제곱근"
+      ],
+      "common_mistakes": [
+        "'4만 맞다'고 넘어감"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "-4",
+            "keywords": [
+              "-4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "두 개",
+            "keywords": [
+              "두 개"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "음의 제곱근",
+            "keywords": [
+              "음의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "'4만 맞다'고 넘어감"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-007",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-01",
+      "objective": "제곱근의 뜻(정의)을 이해하고 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "서술형설명",
+      "difficulty": "상",
+      "question": "x²=a에서 a가 될 수 있는 수의 범위를 이유와 함께 설명해 보세요.",
+      "model_answer": "a≥0입니다. 어떤 실수를 제곱하면 항상 0 이상이 되므로 x²의 값인 a는 음수가 될 수 없기 때문입니다.",
+      "required_keywords": [
+        "a≥0",
+        "제곱",
+        "0 이상",
+        "음수 불가"
+      ],
+      "common_mistakes": [
+        "음수도 가능하다고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "a≥0",
+            "keywords": [
+              "a≥0"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱",
+            "keywords": [
+              "제곱"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "0 이상",
+            "keywords": [
+              "0 이상"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "음수 불가",
+            "keywords": [
+              "음수 불가"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "음수도 가능하다고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-008",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q002",
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "어떤 수든지 제곱근은 항상 2개인가요? 설명해 보세요.",
+      "model_answer": "아닙니다. 양수는 제곱근이 2개, 0은 1개(0), 음수는 제곱근이 없습니다.",
+      "required_keywords": [
+        "양수 2개",
+        "0은 1개",
+        "음수는 없다"
+      ],
+      "common_mistakes": [
+        "항상 2개라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "양수 2개",
+            "keywords": [
+              "양수 2개"
+            ],
+            "synonyms": [
+              "0보다 큰",
+              "양의 수",
+              "플러스 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "0은 1개",
+            "keywords": [
+              "0은 1개"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "음수는 없다",
+            "keywords": [
+              "음수는 없다"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "없",
+              "없고",
+              "없네요",
+              "없습니다",
+              "없아",
+              "없아요",
+              "없어",
+              "없어요",
+              "없요",
+              "없음",
+              "없지",
+              "없지요",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "항상 2개라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-009",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "참거짓판별",
+      "difficulty": "하",
+      "question": "'0의 제곱근은 0 하나뿐이다'는 참인가요, 거짓인가요? 이유를 말해 보세요.",
+      "model_answer": "참입니다. 제곱하여 0이 되는 수는 0뿐이므로 0의 제곱근은 0 하나입니다.",
+      "required_keywords": [
+        "참",
+        "0뿐",
+        "하나"
+      ],
+      "common_mistakes": [
+        "거짓이라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "참",
+            "keywords": [
+              "참"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "0뿐",
+            "keywords": [
+              "0뿐"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "하나",
+            "keywords": [
+              "하나"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "거짓이라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-010",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "참거짓판별",
+      "difficulty": "중",
+      "question": "'-9의 제곱근은 -3이다'는 참인가요, 거짓인가요? 이유를 설명해 보세요.",
+      "model_answer": "거짓입니다. (-3)²=9이지 -9가 아니며, 음수인 -9는 제곱근이 없습니다.",
+      "required_keywords": [
+        "거짓",
+        "음수는 제곱근 없다",
+        "(-3)²=9"
+      ],
+      "common_mistakes": [
+        "-3이 맞다고 답",
+        "(-3)²=-9로 착각"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "거짓",
+            "keywords": [
+              "거짓"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "음수는 제곱근 없다",
+            "keywords": [
+              "음수는 제곱근 없다"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "마이너스 수",
+              "없",
+              "없고",
+              "없네요",
+              "없습니다",
+              "없아",
+              "없아요",
+              "없어",
+              "없어요",
+              "없요",
+              "없음",
+              "없지",
+              "없지요",
+              "음의 수",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "(-3)²=9",
+            "keywords": [
+              "(-3)²=9"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-3이 맞다고 답",
+          "(-3)²=-9로 착각"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-011",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "조건추론",
+      "difficulty": "중",
+      "question": "제곱근이 1개뿐인 수는 무엇인지 이유와 함께 말해 보세요.",
+      "model_answer": "0입니다. 제곱하여 0이 되는 수는 0 하나뿐이기 때문입니다.",
+      "required_keywords": [
+        "0",
+        "하나"
+      ],
+      "common_mistakes": [
+        "1이라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "0",
+            "keywords": [
+              "0"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "하나",
+            "keywords": [
+              "하나"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "1이라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-012",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념비교",
+      "difficulty": "중",
+      "question": "양수의 두 제곱근 사이에는 어떤 관계가 있는지 설명해 보세요.",
+      "model_answer": "절댓값은 서로 같고 부호만 반대입니다. 예를 들어 25의 제곱근은 5와 -5입니다.",
+      "required_keywords": [
+        "절댓값이 같다",
+        "부호가 반대"
+      ],
+      "common_mistakes": [
+        "두 값이 무관하다고 설명"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "절댓값이 같다",
+            "keywords": [
+              "절댓값이 같다"
+            ],
+            "synonyms": [
+              "같",
+              "같고",
+              "같네요",
+              "같습니다",
+              "같아",
+              "같아요",
+              "같어",
+              "같어요",
+              "같요",
+              "같음",
+              "같지",
+              "같지요",
+              "절대값"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "부호가 반대",
+            "keywords": [
+              "부호가 반대"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "두 값이 무관하다고 설명"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-013",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "오류찾기",
+      "difficulty": "상",
+      "question": "'모든 실수는 제곱근을 가진다'는 주장을 반례를 들어 반박해 보세요.",
+      "model_answer": "틀렸습니다. 음수인 -4는 제곱하여 -4가 되는 실수가 없으므로 제곱근이 없습니다.",
+      "required_keywords": [
+        "음수",
+        "반례",
+        "제곱근 없다"
+      ],
+      "common_mistakes": [
+        "반례 없이 '맞다'고 함"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "음수",
+            "keywords": [
+              "음수"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "반례",
+            "keywords": [
+              "반례"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱근 없다",
+            "keywords": [
+              "제곱근 없다"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "없",
+              "없고",
+              "없네요",
+              "없습니다",
+              "없아",
+              "없아요",
+              "없어",
+              "없어요",
+              "없요",
+              "없음",
+              "없지",
+              "없지요",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "반례 없이 '맞다'고 함"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-014",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-02",
+      "objective": "양수·0·음수에 따른 제곱근의 개수를 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "서술형설명",
+      "difficulty": "상",
+      "question": "제곱근의 개수가 양수·0·음수에 따라 달라지는 이유를 제곱의 성질로 설명해 보세요.",
+      "model_answer": "실수를 제곱하면 항상 0 이상이 되므로, 양수는 절댓값이 같은 양·음 두 수가 제곱근이 되고, 0은 0 하나, 음수가 되는 제곱은 없어 음수는 제곱근이 없습니다.",
+      "required_keywords": [
+        "제곱은 0 이상",
+        "양수 2개",
+        "0은 1개",
+        "음수는 없다"
+      ],
+      "common_mistakes": [
+        "부호 논리를 빠뜨림"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "제곱은 0 이상",
+            "keywords": [
+              "제곱은 0 이상"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "양수 2개",
+            "keywords": [
+              "양수 2개"
+            ],
+            "synonyms": [
+              "0보다 큰",
+              "양의 수",
+              "플러스 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "0은 1개",
+            "keywords": [
+              "0은 1개"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "음수는 없다",
+            "keywords": [
+              "음수는 없다"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "없",
+              "없고",
+              "없네요",
+              "없습니다",
+              "없아",
+              "없아요",
+              "없어",
+              "없어요",
+              "없요",
+              "없음",
+              "없지",
+              "없지요",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "부호 논리를 빠뜨림"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-015",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q003",
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "제곱근을 나타내는 기호는 무엇이고 √a는 어떻게 읽나요?",
+      "model_answer": "기호는 √(근호)이며, √a는 '제곱근 a' 또는 '루트 a'라고 읽습니다.",
+      "required_keywords": [
+        "근호",
+        "√",
+        "제곱근 a",
+        "루트 a"
+      ],
+      "common_mistakes": [
+        "기호 이름(근호)을 모름"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "근호",
+            "keywords": [
+              "근호"
+            ],
+            "synonyms": [
+              "루트",
+              "루트 기호"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "√",
+            "keywords": [
+              "√"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱근 a",
+            "keywords": [
+              "제곱근 a"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "루트 a",
+            "keywords": [
+              "루트 a"
+            ],
+            "synonyms": [
+              "제곱근"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "기호 이름(근호)을 모름"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-016",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제2",
+      "question_type": "계산",
+      "difficulty": "하",
+      "question": "7의 제곱근을 근호를 사용하여 나타내 보세요.",
+      "model_answer": "±√7 입니다.",
+      "required_keywords": [
+        "±√7"
+      ],
+      "common_mistakes": [
+        "√7만 씀(음의 제곱근 누락)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "±√7",
+            "keywords": [
+              "±√7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "√7만 씀(음의 제곱근 누락)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-017",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제2",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "10의 양의 제곱근과 25의 음의 제곱근을 근호로 나타내 보세요.",
+      "model_answer": "10의 양의 제곱근은 √10, 25의 음의 제곱근은 -√25(=-5)입니다.",
+      "required_keywords": [
+        "√10",
+        "-√25"
+      ],
+      "common_mistakes": [
+        "부호 반대로 씀"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "√10",
+            "keywords": [
+              "√10"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-√25",
+            "keywords": [
+              "-√25"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "부호 반대로 씀"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-018",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "함정",
+      "difficulty": "중",
+      "question": "√(-2)는 왜 생각하지 않는지 설명해 보세요.",
+      "model_answer": "근호 안의 수는 0 또는 양수여야 하기 때문입니다. -2는 음수라 제곱근이 없으므로 √(-2)는 생각하지 않습니다.",
+      "required_keywords": [
+        "근호 안은 0 이상",
+        "음수",
+        "제곱근 없다"
+      ],
+      "common_mistakes": [
+        "√(-2)를 -√2로 오해"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "근호 안은 0 이상",
+            "keywords": [
+              "근호 안은 0 이상"
+            ],
+            "synonyms": [
+              "루트",
+              "루트 기호"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "음수",
+            "keywords": [
+              "음수"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "제곱근 없다",
+            "keywords": [
+              "제곱근 없다"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "없",
+              "없고",
+              "없네요",
+              "없습니다",
+              "없아",
+              "없아요",
+              "없어",
+              "없어요",
+              "없요",
+              "없음",
+              "없지",
+              "없지요",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "√(-2)를 -√2로 오해"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-019",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념비교",
+      "difficulty": "중",
+      "question": "√a와 ±√a 표기는 어떻게 다른지 설명해 보세요.",
+      "model_answer": "√a는 양의 제곱근 한 개를 뜻하고, ±√a는 양·음 두 제곱근을 함께 나타냅니다.",
+      "required_keywords": [
+        "√a는 양의 제곱근",
+        "±√a는 두 개"
+      ],
+      "common_mistakes": [
+        "둘을 같은 뜻으로 설명"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "√a는 양의 제곱근",
+            "keywords": [
+              "√a는 양의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "±√a는 두 개",
+            "keywords": [
+              "±√a는 두 개"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "둘을 같은 뜻으로 설명"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-020",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-03",
+      "objective": "근호와 제곱근의 표현(√a, ±√a, 용어)을 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "근호(√) 기호의 유래를 간단히 설명해 보세요.",
+      "model_answer": "근호는 뿌리(root)를 뜻하는 라틴어 radix의 첫 글자 r에서 비롯되었고, 이후 데카르트에 의해 오늘날의 모양이 되었습니다.",
+      "required_keywords": [
+        "radix",
+        "r",
+        "뿌리",
+        "데카르트"
+      ],
+      "common_mistakes": [
+        "유래를 모른 채 서술"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "radix",
+            "keywords": [
+              "radix"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "r",
+            "keywords": [
+              "r"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "뿌리",
+            "keywords": [
+              "뿌리"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "데카르트",
+            "keywords": [
+              "데카르트"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "유래를 모른 채 서술"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-021",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-04",
+      "objective": "'a의 제곱근'과 '제곱근 a'의 차이를 구별해 설명할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q005",
+      "question_type": "개념비교",
+      "difficulty": "중",
+      "question": "'3의 제곱근'과 '제곱근 3'은 어떻게 다른지 설명해 보세요.",
+      "model_answer": "'3의 제곱근'은 제곱하여 3이 되는 수로 ±√3(두 개)이고, '제곱근 3'은 3의 양의 제곱근 하나인 √3입니다.",
+      "required_keywords": [
+        "3의 제곱근 ±√3",
+        "제곱근 3 √3",
+        "양의 제곱근"
+      ],
+      "common_mistakes": [
+        "둘을 같다고 설명",
+        "제곱근 3=±√3로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "3의 제곱근 ±√3",
+            "keywords": [
+              "3의 제곱근 ±√3"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱근 3 √3",
+            "keywords": [
+              "제곱근 3 √3"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "양의 제곱근",
+            "keywords": [
+              "양의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "둘을 같다고 설명",
+          "제곱근 3=±√3로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-022",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-04",
+      "objective": "'a의 제곱근'과 '제곱근 a'의 차이를 구별해 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "참거짓판별",
+      "difficulty": "중",
+      "question": "'제곱근 5와 5의 제곱근은 같다'는 참인가요, 거짓인가요?",
+      "model_answer": "거짓입니다. 제곱근 5는 √5(한 개), 5의 제곱근은 ±√5(두 개)입니다.",
+      "required_keywords": [
+        "거짓",
+        "√5",
+        "±√5"
+      ],
+      "common_mistakes": [
+        "참이라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "거짓",
+            "keywords": [
+              "거짓"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "√5",
+            "keywords": [
+              "√5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "±√5",
+            "keywords": [
+              "±√5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "참이라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-023",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-04",
+      "objective": "'a의 제곱근'과 '제곱근 a'의 차이를 구별해 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "'제곱근 7'과 '7의 음의 제곱근'을 각각 근호로 나타내 보세요.",
+      "model_answer": "제곱근 7은 √7, 7의 음의 제곱근은 -√7입니다.",
+      "required_keywords": [
+        "√7",
+        "-√7"
+      ],
+      "common_mistakes": [
+        "부호 혼동"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "√7",
+            "keywords": [
+              "√7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-√7",
+            "keywords": [
+              "-√7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "부호 혼동"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-024",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-04",
+      "objective": "'a의 제곱근'과 '제곱근 a'의 차이를 구별해 설명할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "함정",
+      "difficulty": "상",
+      "question": "a=16처럼 제곱수일 때 'a의 제곱근'과 '제곱근 a'가 특히 헷갈리는 이유를 설명해 보세요.",
+      "model_answer": "16의 제곱근은 ±4(두 개)이고 제곱근 16은 √16=4(한 개)인데, 근호 없이 정수로 딱 떨어져 나오다 보니 개수 구분을 놓치기 쉽기 때문입니다.",
+      "required_keywords": [
+        "16의 제곱근 ±4",
+        "제곱근 16 =4",
+        "개수"
+      ],
+      "common_mistakes": [
+        "둘 다 4라고만 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "16의 제곱근 ±4",
+            "keywords": [
+              "16의 제곱근 ±4"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "제곱근 16 =4",
+            "keywords": [
+              "제곱근 16 =4"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "개수",
+            "keywords": [
+              "개수"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "둘 다 4라고만 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-025",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-05",
+      "objective": "제곱수의 제곱근을 근호 없이 나타낼 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q004",
+      "question_type": "계산",
+      "difficulty": "하",
+      "question": "√16을 근호를 사용하지 않고 나타내 보세요.",
+      "model_answer": "√16=4 입니다. 제곱하여 16이 되는 양수가 4이기 때문입니다.",
+      "required_keywords": [
+        "4"
+      ],
+      "common_mistakes": [
+        "±4로 답(√ 자체는 양의 제곱근)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "4",
+            "keywords": [
+              "4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "±4로 답(√ 자체는 양의 제곱근)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-026",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-05",
+      "objective": "제곱수의 제곱근을 근호 없이 나타낼 수 있다",
+      "source": "book_example",
+      "source_ref": "예제4",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√36, √0.04, -√144를 근호 없이 나타내 보세요.",
+      "model_answer": "√36=6, √0.04=0.2, -√144=-12 입니다.",
+      "required_keywords": [
+        "6",
+        "0.2",
+        "-12"
+      ],
+      "common_mistakes": [
+        "-√144를 12로(부호 누락)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "6",
+            "keywords": [
+              "6"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "0.2",
+            "keywords": [
+              "0.2"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-12",
+            "keywords": [
+              "-12"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-√144를 12로(부호 누락)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-027",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-05",
+      "objective": "제곱수의 제곱근을 근호 없이 나타낼 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념설명",
+      "difficulty": "중",
+      "question": "어떤 수의 제곱근을 근호 없이 나타낼 수 있는 조건은 무엇인지 설명해 보세요.",
+      "model_answer": "근호 안의 수가 제곱수(어떤 유리수의 제곱)일 때 근호 없이 나타낼 수 있습니다.",
+      "required_keywords": [
+        "제곱수",
+        "근호 안"
+      ],
+      "common_mistakes": [
+        "조건 없이 항상 가능하다고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "제곱수",
+            "keywords": [
+              "제곱수"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "근호 안",
+            "keywords": [
+              "근호 안"
+            ],
+            "synonyms": [
+              "루트",
+              "루트 기호"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "조건 없이 항상 가능하다고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-028",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-05",
+      "objective": "제곱수의 제곱근을 근호 없이 나타낼 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "오류찾기",
+      "difficulty": "중",
+      "question": "'√20은 어떤 자연수와 같다'는 왜 옳지 않은지 설명해 보세요.",
+      "model_answer": "20은 제곱수가 아니기 때문입니다. 제곱수(1,4,9,16,25,…)가 아니면 근호를 벗겨 자연수로 나타낼 수 없습니다.",
+      "required_keywords": [
+        "20은 제곱수 아님",
+        "제곱수"
+      ],
+      "common_mistakes": [
+        "√20=10 등으로 잘못 계산"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "20은 제곱수 아님",
+            "keywords": [
+              "20은 제곱수 아님"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱수",
+            "keywords": [
+              "제곱수"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "√20=10 등으로 잘못 계산"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-029",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-06",
+      "objective": "a>0일 때 (√a)², √(a²)의 값을 설명하고 계산할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q006",
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "a>0일 때 (√a)²의 값은 무엇이고 왜 그런지 설명해 보세요.",
+      "model_answer": "a입니다. √a는 제곱하여 a가 되는 양수이므로 (√a)²=a가 됩니다.",
+      "required_keywords": [
+        "a",
+        "제곱하면 a"
+      ],
+      "common_mistakes": [
+        "√a로 답(제곱 처리 안 함)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "a",
+            "keywords": [
+              "a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "제곱하면 a",
+            "keywords": [
+              "제곱하면 a"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "√a로 답(제곱 처리 안 함)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-030",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-06",
+      "objective": "a>0일 때 (√a)², √(a²)의 값을 설명하고 계산할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제6",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "(√10)², (-√13)², √((3/4)²), √((-0.3)²)을 계산해 보세요.",
+      "model_answer": "차례로 10, 13, 3/4, 0.3 입니다.",
+      "required_keywords": [
+        "10",
+        "13",
+        "3/4",
+        "0.3"
+      ],
+      "common_mistakes": [
+        "부호·제곱 처리 실수"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "10",
+            "keywords": [
+              "10"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "13",
+            "keywords": [
+              "13"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "3/4",
+            "keywords": [
+              "3/4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "0.3",
+            "keywords": [
+              "0.3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "부호·제곱 처리 실수"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-031",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-06",
+      "objective": "a>0일 때 (√a)², √(a²)의 값을 설명하고 계산할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "개념비교",
+      "difficulty": "중",
+      "question": "a>0일 때 (√a)²과 √(a²)이 같은 값이 되는 이유를 설명해 보세요.",
+      "model_answer": "둘 다 a입니다. (√a)²은 a의 제곱근을 제곱한 것이라 a가 되고, √(a²)은 a²의 양의 제곱근이라 a가 됩니다.",
+      "required_keywords": [
+        "둘 다 a",
+        "양의 제곱근"
+      ],
+      "common_mistakes": [
+        "한쪽만 a로 처리"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "둘 다 a",
+            "keywords": [
+              "둘 다 a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "양의 제곱근",
+            "keywords": [
+              "양의 제곱근"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "루트",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "한쪽만 a로 처리"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-032",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-06",
+      "objective": "a>0일 때 (√a)², √(a²)의 값을 설명하고 계산할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "참거짓판별",
+      "difficulty": "중",
+      "question": "a>0일 때 √((-a)²)=a는 참인가요? 이유를 설명해 보세요.",
+      "model_answer": "참입니다. (-a)²=a²이고 a>0이므로 √(a²)=a가 됩니다.",
+      "required_keywords": [
+        "참",
+        "(-a)²=a²"
+      ],
+      "common_mistakes": [
+        "-a로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "참",
+            "keywords": [
+              "참"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "(-a)²=a²",
+            "keywords": [
+              "(-a)²=a²"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-a로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-033",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-07",
+      "objective": "√(a²)=|a|를 이해하고 문자식의 부호에 따라 근호를 정리할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q007",
+      "question_type": "개념설명",
+      "difficulty": "중",
+      "question": "a<0일 때 √(a²)의 값은 무엇이고 왜 -a가 되는지 설명해 보세요.",
+      "model_answer": "-a입니다. 제곱이 음수를 양수로 바꾸므로 √(a²)은 항상 양수가 되어야 하는데, a<0이면 -a가 양수이므로 √(a²)=-a입니다.",
+      "required_keywords": [
+        "-a",
+        "a<0",
+        "양수"
+      ],
+      "common_mistakes": [
+        "항상 a라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "-a",
+            "keywords": [
+              "-a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "a<0",
+            "keywords": [
+              "a<0"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "양수",
+            "keywords": [
+              "양수"
+            ],
+            "synonyms": [
+              "0보다 큰",
+              "양의 수",
+              "플러스 수"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "항상 a라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-034",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-07",
+      "objective": "√(a²)=|a|를 이해하고 문자식의 부호에 따라 근호를 정리할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제7",
+      "question_type": "계산",
+      "difficulty": "상",
+      "question": "0<a<1일 때 √((a-2)²)을 간단히 하세요.",
+      "model_answer": "a-2<0이므로 √((a-2)²)=-(a-2)=-a+2 입니다.",
+      "required_keywords": [
+        "a-2<0",
+        "-(a-2)",
+        "-a+2"
+      ],
+      "common_mistakes": [
+        "a-2로 그대로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "a-2<0",
+            "keywords": [
+              "a-2<0"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-(a-2)",
+            "keywords": [
+              "-(a-2)"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-a+2",
+            "keywords": [
+              "-a+2"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "a-2로 그대로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-035",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-07",
+      "objective": "√(a²)=|a|를 이해하고 문자식의 부호에 따라 근호를 정리할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "서술형설명",
+      "difficulty": "상",
+      "question": "모든 실수 a에 대해 √(a²)=|a|가 성립하는 이유를 설명해 보세요.",
+      "model_answer": "a≥0이면 √(a²)=a, a<0이면 √(a²)=-a인데 이는 절댓값의 정의와 정확히 같으므로 √(a²)=|a|입니다.",
+      "required_keywords": [
+        "절댓값",
+        "a≥0이면 a",
+        "a<0이면 -a"
+      ],
+      "common_mistakes": [
+        "|a| 연결을 못 함"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "절댓값",
+            "keywords": [
+              "절댓값"
+            ],
+            "synonyms": [
+              "절대값"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "a≥0이면 a",
+            "keywords": [
+              "a≥0이면 a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "a<0이면 -a",
+            "keywords": [
+              "a<0이면 -a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "|a| 연결을 못 함"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-036",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-07",
+      "objective": "√(a²)=|a|를 이해하고 문자식의 부호에 따라 근호를 정리할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제7",
+      "question_type": "조건추론",
+      "difficulty": "상",
+      "question": "a>0, b<0일 때 (√a)²-√((-b)²)을 간단히 하세요.",
+      "model_answer": "(√a)²=a(양수), √((-b)²)=-b(양수)이므로 a-(-b)=a+b 입니다.",
+      "required_keywords": [
+        "a",
+        "-b",
+        "a+b"
+      ],
+      "common_mistakes": [
+        "a-b로 답(부호 오류)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "a",
+            "keywords": [
+              "a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-b",
+            "keywords": [
+              "-b"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "a+b",
+            "keywords": [
+              "a+b"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "a-b로 답(부호 오류)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-037",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-07",
+      "objective": "√(a²)=|a|를 이해하고 문자식의 부호에 따라 근호를 정리할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "함정",
+      "difficulty": "상",
+      "question": "√(a²)=a라고 항상 써도 되는지 판단하고 이유를 설명해 보세요.",
+      "model_answer": "안 됩니다. a≥0일 때만 √(a²)=a이고, a<0이면 √(a²)=-a입니다. 부호를 먼저 확인해야 합니다.",
+      "required_keywords": [
+        "a≥0일 때만",
+        "a<0이면 -a",
+        "부호 확인"
+      ],
+      "common_mistakes": [
+        "항상 a라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "a≥0일 때만",
+            "keywords": [
+              "a≥0일 때만"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "a<0이면 -a",
+            "keywords": [
+              "a<0이면 -a"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "부호 확인",
+            "keywords": [
+              "부호 확인"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "항상 a라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-038",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-08",
+      "objective": "제곱근의 성질을 이용해 근호가 섞인 식을 계산할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q008",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√((-3)²)+(-√10)²-√25 를 계산하고 과정을 설명해 보세요.",
+      "model_answer": "√((-3)²)=3, (-√10)²=10, √25=5이므로 3+10-5=8 입니다.",
+      "required_keywords": [
+        "3",
+        "10",
+        "5",
+        "8"
+      ],
+      "common_mistakes": [
+        "√((-3)²)를 -3으로 처리"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "3",
+            "keywords": [
+              "3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "10",
+            "keywords": [
+              "10"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "5",
+            "keywords": [
+              "5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "8",
+            "keywords": [
+              "8"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "√((-3)²)를 -3으로 처리"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-039",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-08",
+      "objective": "제곱근의 성질을 이용해 근호가 섞인 식을 계산할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제8",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√(11²)+(-√7)²-√36 을 계산해 보세요.",
+      "model_answer": "11+7-6=12 입니다.",
+      "required_keywords": [
+        "11",
+        "7",
+        "6",
+        "12"
+      ],
+      "common_mistakes": [
+        "√36을 6이 아닌 값으로"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "11",
+            "keywords": [
+              "11"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "7",
+            "keywords": [
+              "7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "6",
+            "keywords": [
+              "6"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "12",
+            "keywords": [
+              "12"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "√36을 6이 아닌 값으로"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-040",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-08",
+      "objective": "제곱근의 성질을 이용해 근호가 섞인 식을 계산할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제8",
+      "question_type": "계산",
+      "difficulty": "상",
+      "question": "√((-6)²)×(-√(1/9))² 을 계산해 보세요.",
+      "model_answer": "√((-6)²)=6, (-√(1/9))²=1/9 이므로 6×1/9=2/3 입니다.",
+      "required_keywords": [
+        "6",
+        "1/9",
+        "2/3"
+      ],
+      "common_mistakes": [
+        "부호·분수 처리 실수"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "6",
+            "keywords": [
+              "6"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "1/9",
+            "keywords": [
+              "1/9"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "2/3",
+            "keywords": [
+              "2/3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "부호·분수 처리 실수"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-041",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-08",
+      "objective": "제곱근의 성질을 이용해 근호가 섞인 식을 계산할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제8",
+      "question_type": "계산",
+      "difficulty": "상",
+      "question": "√((1/7)²)÷(-√(2/7))² 을 계산해 보세요.",
+      "model_answer": "1/7÷2/7 = 1/7×7/2 = 1/2 입니다.",
+      "required_keywords": [
+        "1/7",
+        "2/7",
+        "1/2"
+      ],
+      "common_mistakes": [
+        "나눗셈을 곱셈으로 안 바꿈"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "1/7",
+            "keywords": [
+              "1/7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "2/7",
+            "keywords": [
+              "2/7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "1/2",
+            "keywords": [
+              "1/2"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "나눗셈을 곱셈으로 안 바꿈"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-042",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q009",
+      "question_type": "개념설명",
+      "difficulty": "중",
+      "question": "√(3x)가 자연수가 되려면 자연수 x는 어떤 꼴이어야 하는지 설명해 보세요.",
+      "model_answer": "근호 안 3x가 제곱수여야 하므로 x는 3×(자연수)² 꼴이어야 합니다.",
+      "required_keywords": [
+        "제곱수",
+        "3×(자연수)²"
+      ],
+      "common_mistakes": [
+        "아무 3의 배수면 된다고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "제곱수",
+            "keywords": [
+              "제곱수"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "3×(자연수)²",
+            "keywords": [
+              "3×(자연수)²"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "아무 3의 배수면 된다고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-043",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q009",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√(3x)가 자연수가 되도록 하는 가장 작은 자연수 x를 구하세요.",
+      "model_answer": "x=3 입니다. 3×3=9=3²이 되어 √9=3(자연수)이 됩니다.",
+      "required_keywords": [
+        "3",
+        "제곱수",
+        "9"
+      ],
+      "common_mistakes": [
+        "1이라고 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "3",
+            "keywords": [
+              "3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "제곱수",
+            "keywords": [
+              "제곱수"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "9",
+            "keywords": [
+              "9"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "1이라고 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-044",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제9",
+      "question_type": "계산",
+      "difficulty": "상",
+      "question": "√(18x)가 자연수가 되도록 하는 가장 작은 자연수 x를 구하세요.",
+      "model_answer": "18=2×3²이므로 x=2일 때 18×2=36=6²이 되어 √36=6(자연수). 따라서 x=2 입니다.",
+      "required_keywords": [
+        "18=2×3²",
+        "x=2",
+        "36"
+      ],
+      "common_mistakes": [
+        "x=1 또는 x=18로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "18=2×3²",
+            "keywords": [
+              "18=2×3²"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "x=2",
+            "keywords": [
+              "x=2"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "36",
+            "keywords": [
+              "36"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "x=1 또는 x=18로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-045",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제9",
+      "question_type": "계산",
+      "difficulty": "상",
+      "question": "√(20/x)가 자연수가 되도록 하는 가장 작은 자연수 x를 구하세요.",
+      "model_answer": "20/x=2²×5/x가 제곱수여야 하므로 x=5일 때 20/5=4=2². 따라서 x=5 입니다.",
+      "required_keywords": [
+        "20=2²×5",
+        "x=5",
+        "4"
+      ],
+      "common_mistakes": [
+        "약수가 아닌 값을 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "20=2²×5",
+            "keywords": [
+              "20=2²×5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "x=5",
+            "keywords": [
+              "x=5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "4",
+            "keywords": [
+              "4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "약수가 아닌 값을 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-046",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제9",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√(20-x)가 자연수가 되도록 하는 가장 작은 자연수 x를 구하세요.",
+      "model_answer": "20-x가 제곱수(1,4,9,16)이면 됩니다. 가장 작은 x는 20-x=16, 즉 x=4 입니다.",
+      "required_keywords": [
+        "제곱수",
+        "20-x",
+        "x=4"
+      ],
+      "common_mistakes": [
+        "가장 큰 제곱수를 안 고름"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "제곱수",
+            "keywords": [
+              "제곱수"
+            ],
+            "synonyms": [
+              "같은 수를 곱",
+              "두 번 곱",
+              "자기자신을 곱",
+              "제곱하면",
+              "제곱해서"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "20-x",
+            "keywords": [
+              "20-x"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "x=4",
+            "keywords": [
+              "x=4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "가장 큰 제곱수를 안 고름"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-047",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-09",
+      "objective": "근호 안이 제곱수가 되는 조건을 이용해 미지수를 구할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "조건추론",
+      "difficulty": "상",
+      "question": "√(3x)가 자연수가 되도록 하는 두 자리 자연수 x 중 가장 작은 것을 구하세요.",
+      "model_answer": "x는 3×(자연수)² 꼴(3,12,27,48,…)입니다. 이 중 두 자리 수의 최소는 x=12(√36=6)입니다.",
+      "required_keywords": [
+        "3×(자연수)²",
+        "12"
+      ],
+      "common_mistakes": [
+        "3을 답(한 자리)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "3×(자연수)²",
+            "keywords": [
+              "3×(자연수)²"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "12",
+            "keywords": [
+              "12"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "3을 답(한 자리)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-048",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "book_QA",
+      "source_ref": "Q010",
+      "question_type": "개념설명",
+      "difficulty": "하",
+      "question": "a,b가 양수이고 a<b일 때 √a와 √b 중 어느 것이 큰지 설명해 보세요.",
+      "model_answer": "√a<√b입니다. 근호 안의 수가 클수록 제곱근도 크기 때문입니다.",
+      "required_keywords": [
+        "√a<√b",
+        "근호 안이 클수록 크다"
+      ],
+      "common_mistakes": [
+        "부호 반대로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "√a<√b",
+            "keywords": [
+              "√a<√b"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": true
+          },
+          {
+            "concept": "근호 안이 클수록 크다",
+            "keywords": [
+              "근호 안이 클수록 크다"
+            ],
+            "synonyms": [
+              "루트",
+              "루트 기호",
+              "크",
+              "크고",
+              "크네요",
+              "크습니다",
+              "크아",
+              "크아요",
+              "크어",
+              "크어요",
+              "크요",
+              "크음",
+              "크지",
+              "크지요"
+            ],
+            "weight": 1,
+            "requires_explanation": true
+          }
+        ],
+        "red_flags": [
+          "부호 반대로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-049",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제10",
+      "question_type": "계산",
+      "difficulty": "하",
+      "question": "√6과 √7의 대소를 비교하세요.",
+      "model_answer": "6<7이므로 √6<√7 입니다.",
+      "required_keywords": [
+        "6<7",
+        "√6<√7"
+      ],
+      "common_mistakes": [
+        "대소 반대"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "6<7",
+            "keywords": [
+              "6<7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "√6<√7",
+            "keywords": [
+              "√6<√7"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "대소 반대"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-050",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제10",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√5와 2의 대소를 비교하고 방법을 설명해 보세요.",
+      "model_answer": "2=√4로 바꾸면 4<5이므로 √4<√5, 즉 √5>2 입니다.",
+      "required_keywords": [
+        "2=√4",
+        "4<5",
+        "√5>2"
+      ],
+      "common_mistakes": [
+        "근호 없는 수를 안 바꿈"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "2=√4",
+            "keywords": [
+              "2=√4"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "4<5",
+            "keywords": [
+              "4<5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "√5>2",
+            "keywords": [
+              "√5>2"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "근호 없는 수를 안 바꿈"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-051",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제10",
+      "question_type": "계산",
+      "difficulty": "중",
+      "question": "√(1/2)와 √(1/3)의 대소를 비교하세요.",
+      "model_answer": "1/2>1/3이므로 √(1/2)>√(1/3) 입니다.",
+      "required_keywords": [
+        "1/2>1/3",
+        "√(1/2)>√(1/3)"
+      ],
+      "common_mistakes": [
+        "분수 대소 혼동"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "1/2>1/3",
+            "keywords": [
+              "1/2>1/3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "√(1/2)>√(1/3)",
+            "keywords": [
+              "√(1/2)>√(1/3)"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "분수 대소 혼동"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-052",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "book_example",
+      "source_ref": "예제10",
+      "question_type": "함정",
+      "difficulty": "상",
+      "question": "-√2와 -√3의 대소를 비교하고 이유를 설명해 보세요.",
+      "model_answer": "√2<√3인데 음수는 부호가 반대이므로 -√2>-√3 입니다.",
+      "required_keywords": [
+        "√2<√3",
+        "음수는 반대",
+        "-√2>-√3"
+      ],
+      "common_mistakes": [
+        "-√2<-√3로 답"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "√2<√3",
+            "keywords": [
+              "√2<√3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "음수는 반대",
+            "keywords": [
+              "음수는 반대"
+            ],
+            "synonyms": [
+              "0보다 작은",
+              "마이너스 수",
+              "음의 수"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "-√2>-√3",
+            "keywords": [
+              "-√2>-√3"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "-√2<-√3로 답"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-053",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "조건추론",
+      "difficulty": "상",
+      "question": "√x<3을 만족하는 자연수 x의 개수를 구하세요.",
+      "model_answer": "양변을 제곱하면 x<9이므로 x=1,2,…,8, 모두 8개입니다.",
+      "required_keywords": [
+        "x<9",
+        "8개"
+      ],
+      "common_mistakes": [
+        "9를 포함(등호 처리 오류)"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "x<9",
+            "keywords": [
+              "x<9"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "8개",
+            "keywords": [
+              "8개"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "9를 포함(등호 처리 오류)"
+        ]
+      }
+    },
+    {
+      "id": "I-1-01-054",
+      "daedanwon": "I. 실수와 그 계산",
+      "jungdanwon": "1. 제곱근과 실수",
+      "sodanwon": "01 제곱근의 뜻과 성질",
+      "objective_id": "OBJ-10",
+      "objective": "제곱근의 대소 관계를 이해하고 두 수의 크기를 비교할 수 있다",
+      "source": "AI_generated",
+      "source_ref": null,
+      "question_type": "실생활응용",
+      "difficulty": "중",
+      "question": "넓이가 각각 3, 5인 두 정사각형의 한 변의 길이를 비교하여 √3과 √5의 대소를 설명해 보세요.",
+      "model_answer": "정사각형은 넓이가 넓을수록 한 변이 깁니다. 3<5이므로 √3<√5 입니다.",
+      "required_keywords": [
+        "넓이가 넓을수록 변이 길다",
+        "3<5",
+        "√3<√5"
+      ],
+      "common_mistakes": [
+        "넓이와 변의 관계를 뒤집음"
+      ],
+      "rubric": {
+        "pass_threshold": 80,
+        "criteria": [
+          {
+            "concept": "넓이가 넓을수록 변이 길다",
+            "keywords": [
+              "넓이가 넓을수록 변이 길다"
+            ],
+            "synonyms": [
+              "길",
+              "길고",
+              "길네요",
+              "길습니다",
+              "길아",
+              "길아요",
+              "길어",
+              "길어요",
+              "길요",
+              "길음",
+              "길지",
+              "길지요"
+            ],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "3<5",
+            "keywords": [
+              "3<5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          },
+          {
+            "concept": "√3<√5",
+            "keywords": [
+              "√3<√5"
+            ],
+            "synonyms": [],
+            "weight": 1,
+            "requires_explanation": false
+          }
+        ],
+        "red_flags": [
+          "넓이와 변의 관계를 뒤집음"
+        ]
+      }
+    }
+  ]
+}
